@@ -55,7 +55,7 @@ This chart runs one node. For a highly available cluster with quorum queues, use
 | Key | Default | Description |
 |---|---|---|
 | `image.repository` | `ghcr.io/think-cube/rabbitmq-stomp` | Image |
-| `image.tag` | `2.0.0` | Image tag |
+| `image.tag` | `2.0.2` | Image tag |
 | `image.digest` | `""` | Image digest; used instead of the tag when set |
 | `auth.existingSecret` | `""` | Existing Secret with `username` and `password` |
 | `auth.username` / `auth.password` | `""` | Admin user created on first start |
